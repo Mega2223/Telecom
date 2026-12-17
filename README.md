@@ -6,7 +6,7 @@ An (WIP) Lua implementation of a routing structure using a distributed systems a
 
 Telecom is a lua implementation of a adaptable and scalable routing network that aims to provide a reliable and flexible routing service to a number of clients.
 
-It's made with [CC Tweaked](https://github.com/cc-tweaked/CC-Tweaked)'s modem API in mind, however due to the fairly modular code structure, you can wrap the library around another framework with minor changes to the code. It also natively supports Ale32bit's [Classic Peripherals](github.com/Ale32bit/ClassicPeripherals) towers with the RadioRouter firmware module.  
+It's made with [CC Tweaked](https://github.com/cc-tweaked/CC-Tweaked)'s modem API in mind, however due to the fairly modular code structure, you can wrap the library around another framework with minor changes to the code. It also natively supports Ale32bit's [Classic Peripherals](https://github.com/Ale32bit/ClassicPeripherals) towers with the RadioRouter firmware module.  
 
 It implements very common distributed systems algorithms with some assumptions:
 - There is only a single shared transmission channel which all messages go though.
